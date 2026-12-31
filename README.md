@@ -1,2 +1,2 @@
 # leetcode-solutions
-My daily LeetCode DSA solutions, synced with LeetSync
+My daily LeetCode DSA solutions
